@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { View, Text, TextInput, TextInputProps } from 'react-native';
 import { MaterialIcons } from '@expo/vector-icons';
@@ -11,7 +12,7 @@ interface InputProps extends TextInputProps {
 
 export default function Input({ label, icon, error, className, ...props }: InputProps) {
   return (
-    <View className={`w-full ${className}`}>
+    <View className={`w-full ${className || ''}`}>
       {label && <Text className="text-slate-700 dark:text-slate-300 text-sm font-medium mb-2">{label}</Text>}
       <View className="relative w-full">
         {icon && (

@@ -1,0 +1,1 @@
+// File deleted, replaced by home.tsx
