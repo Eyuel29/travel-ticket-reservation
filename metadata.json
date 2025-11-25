@@ -1,0 +1,7 @@
+{
+  "name": "TicketApp",
+  "description": "A comprehensive ticket reservation and validation system for events and venues, featuring customer booking flows and operator validation tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
